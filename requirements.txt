@@ -1,3 +1,9 @@
 pandas
 fsspec
 huggingface_hub
+datasets
+transformers
+torch
+torchvision
+scikit-learn
+scipy
