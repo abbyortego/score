@@ -1,4 +1,5 @@
 .venv/
+models/*
 bert-ft-preferences/*
 bert-ft-importance/*
 bert-ft-response/*
